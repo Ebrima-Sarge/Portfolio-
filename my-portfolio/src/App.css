@@ -1,0 +1,11 @@
+:root, body{
+  background-image: url(./componets/Icons/Background.svg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin: 0;
+padding: 0;
+overscroll-behavior-block: none;
+min-height: 100vh;
+min-width: 100%;
+
+}
