@@ -1,14 +1,14 @@
-import { Link } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
+import '../App.css';
 
 export function HeaderNav() {
   return (
-    <header>
-      <nav>
-        <ul style={{ display: 'flex', justifyContent: 'center', gap: '10rem',
-          listStyle: 'none', marginTop: '5rem', backgroundColor: 'white', paddingBlock: '1rem' }}>
-          <li><Link to="/aboutme">About Me</Link></li>
-          <li><Link to="/projects">Projects</Link></li>
-          <li><Link to="/resume">Resume</Link></li>
+    <header className="site-header">
+      <nav className="site-nav">
+        <ul className="nav-list">
+          <li><NavLink to="/" end className={({ isActive }) => `nav-link ${isActive ? 'nav-link--active' : ''}`}>About Me</NavLink></li>
+          <li><NavLink to="/projects" className={({ isActive }) => `nav-link ${isActive ? 'nav-link--active' : ''}`}>Projects</NavLink></li>
+          <li><NavLink to="/resume" className={({ isActive }) => `nav-link ${isActive ? 'nav-link--active' : ''}`}>Resume</NavLink></li>
         </ul>
       </nav>
     </header>

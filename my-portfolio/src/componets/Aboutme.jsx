@@ -1,19 +1,23 @@
 import Profile from './Icons/profile.png';
 import Linkdle from './Icons/Linkdle.svg';
 import Github from './Icons/Github.svg';
+import '../App.css';
 
 
 export function Aboutme() {
   return (
     <>
       <main>
-        <div style={{ maxWidth: '100%', display: 'flex', justifyContent: 'center',
-          alignItems: 'center', position: 'relative', padding: '7rem', gap: '5rem' }}>
-          <div style={{ marginTop: '5rem', color: 'white', fontSize: 20,
-            fontFamily: 'Inter', fontWeight: '400', wordWrap: 'break-word' }}>
+        <div style={{
+          maxWidth: '100%', display: 'flex', justifyContent: 'center',
+          alignItems: 'center', position: 'relative', padding: '7rem', gap: '5rem'
+        }}>
+          <div className='introBlock'>
             Hi, I'm Ebrima Sarge a Frontend Developer<br />
             With great skills of HTML, CSS, and JavaScript currently studying at Hyper Island.
           </div>
+
+
           <img style={{ height: '15rem', width: '15rem' }} src={Profile} alt="Profile photo" />
         </div>
       </main>
@@ -24,8 +28,8 @@ export function Aboutme() {
         </div>
         <div style={{ display: 'flex', justifyContent: 'center' }}>
           <nav>
-            <img src={Linkdle} alt="LinkedIn" />
-            <img src={Github} alt="GitHub" />
+            <img className="Linkdle" src={Linkdle} alt="LinkedIn" />
+            <img className="Github" src={Github} alt="GitHub" />
           </nav>
         </div>
       </section>
