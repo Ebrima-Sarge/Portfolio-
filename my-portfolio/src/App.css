@@ -1,11 +1,36 @@
-:root, body{
-  background-image: url(./componets/Icons/Background.svg);
-  background-size: cover;
-  background-repeat: no-repeat;
-  margin: 0;
-padding: 0;
-overscroll-behavior-block: none;
-min-height: 100vh;
-min-width: 100%;
 
+
+  
+
+:root {
+  /* Colours */
+  --bg-primary:      #1c1c1c;
+  --bg-card:         rgba(255, 255, 255, 0.04);
+  --bg-card-dark:    rgba(0, 0, 0, 0.35);
+  --bg-nav:          #e8e6e0;
+  --text-primary:    #e0e0d8;
+  --text-muted:      #888880;
+  --text-nav:        #1a1a1a;
+  --border-card:     rgba(255, 255, 255, 0.07);
+  --accent:          #1E3A5F;
+
+  /* Spacing scale */
+  --space-xs:  0.5rem;
+  --space-sm:  1rem;
+  --space-md:  1.5rem;
+  --space-lg:  2rem;
+  --space-xl:  3rem;
+
+  /* Breakpoints (use in JS via matchMedia) */
+  --bp-sm:  600px;
+  --bp-md:  900px;
+  --bp-lg:  1200px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-image: url('./componets/Icons/Background.svg');
+  font-family: 'Georgia', serif;
+  min-height: 100vh;
 }

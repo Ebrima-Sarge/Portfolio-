@@ -1,9 +1,9 @@
-import { HeaderNav } from "./HeaderNav";
+
 
 export function Project() {
 
     return (
-        <HeaderNav/>
+        <h1>hell00</h1>
 
     )
     
