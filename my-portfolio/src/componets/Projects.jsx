@@ -4,9 +4,9 @@ import Booknest from './Icons/BooknestProject.mp4';
 const projectsData = [
     {
         id: 1,
-        title: "Project Alpha",
-        description: "An innovative frontend application built with React and modern CSS. The app features state-of-the-art UI/UX, responsive dynamic layouts, and seamless API integrations.",
-        tech: ["React", "JavaScript", "CSS API"],
+        title: "Booknest",
+        description: "Booknest is a Book store application build on Team collaboration that allows users to search for books and save them to their personal library and chart also view new arrivals. It features a modern UI/UX, responsive dynamic layouts, and relys heavily on javascript.",
+        tech: ["JavaScript, CSS, And SCSS"],
         videoUrl: Booknest,
         liveLink: "#",
         githubLink: "#",
