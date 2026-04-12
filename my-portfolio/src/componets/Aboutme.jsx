@@ -28,8 +28,12 @@ export function Aboutme() {
         </div>
         <div style={{ display: 'flex', justifyContent: 'center' }}>
           <nav>
-            <img className="Linkdle" src={Linkdle} alt="LinkedIn" />
-            <img className="Github" src={Github} alt="GitHub" />
+            <a href="https://www.linkedin.com/in/ebrima-sarge-4b65ba215?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">
+              <img className="Linkdle" src={Linkdle} alt="LinkedIn" />
+            </a>
+            <a href="https://github.com/Ebrima-Sarge">
+              <img className="Github" src={Github} alt="GitHub" />
+            </a>
           </nav>
         </div>
       </section>

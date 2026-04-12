@@ -23,18 +23,21 @@
   --bp-lg: 1200px;
 }
 
+body {
+  background-image: url('./componets/Icons/Background.svg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: 'Georgia', serif;
+  min-height: 100vh;
+}
+
 *,
 *::before,
 *::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-}
-
-body {
-  background-image: url('./componets/Icons/Background.svg');
-  font-family: 'Georgia', serif;
-  min-height: 100vh;
 }
 
 .Linkdle {

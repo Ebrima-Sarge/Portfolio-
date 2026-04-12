@@ -1,9 +1,4 @@
-:root, body{
-  background-image: url(./componets/Icons/Background.svg);
-  background-size: cover;
-  margin: 0;
-padding: 0;
-min-height: 100vh;
-min-width: 100%;
-
-}
+/* 
+  Global styles are in App.css (imported by main.jsx).
+  This file is kept as a placeholder.
+*/
