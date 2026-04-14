@@ -1,4 +1,4 @@
-import Profile from './Icons/profile.png';
+import Profile from './Icons/profile.jpeg';
 import Linkdle from './Icons/Linkdle.svg';
 import Github from './Icons/Github.svg';
 import '../App.css';
@@ -14,7 +14,7 @@ export function Aboutme() {
         }}>
           <div className='introBlock'>
             Hi, I'm Ebrima Sarge a Frontend Developer<br />
-            With great skills of HTML, CSS, and JavaScript currently studying at Hyper Island.
+            with a great skills of CSS, and JavaScript, Typescript and React. I focus on building modern, responsive and user-friendly web applications also priotizing SEO and accessibility. I love exploring new technologies and learning new things by taking on new challenges.
           </div>
 
 

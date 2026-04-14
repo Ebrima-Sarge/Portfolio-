@@ -1,34 +1,27 @@
 import './Projects.css';
 import Booknest from './Icons/BooknestProject.mp4';
+import RideLap from './Icons/RideLap.mp4';
 
 const projectsData = [
     {
         id: 1,
         title: "Booknest",
-        description: "Booknest is a Book store application build on Team collaboration that allows users to search for books and save them to their personal library and chart also view new arrivals. It features a modern UI/UX, responsive dynamic layouts, and relys heavily on javascript.",
-        tech: ["JavaScript, CSS, And SCSS"],
+        description: "Booknest is a Book store application build on Team collaboration that allows users to search for books and save them to their personal library and chart also view new arrivals. It features a modern UI/UX, responsive dynamic layouts, and relys heavily on SSR.",
+        tech: ["HTML, JavaScript, SCSS, Figma"],
         videoUrl: Booknest,
         liveLink: "#",
         githubLink: "#",
     },
     {
         id: 2,
-        title: "Project Beta",
-        description: "A comprehensive dashboard designed for handling complex datasets. Includes rich data visualization and interactive components tailored for advanced analytics workflows.",
-        tech: ["JavaScript", "HTML", "Responsive"],
-        videoUrl: "",
+        title: "RideLap",
+        description: "RideLap is a personal project powered by a custom REST API designed to function like Uber. It manages rider data, including names, pickup locations, and drop-offs. The application allows users to add, update, and delete rider profiles, while also enabling drivers to update the time duration of their rides.",
+        tech: ["HTML", "CSS", "JavaScript , React, Mongodb, Nodejs"],
+        videoUrl: RideLap,
         liveLink: "#",
         githubLink: "#",
     },
-    {
-        id: 3,
-        title: "Project Gamma",
-        description: "A visually striking e-commerce placeholder template utilizing modern glassmorphism themes. Emphasizes fast loading times, SEO best practices, and accessible components.",
-        tech: ["Figma", "CSS", "Design"],
-        videoUrl: "",
-        liveLink: "#",
-        githubLink: "#",
-    }
+
 ];
 
 export function Projects() {
